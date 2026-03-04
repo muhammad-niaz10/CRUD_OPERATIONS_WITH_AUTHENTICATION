@@ -1,0 +1,17 @@
+[
+    {
+        "id": 6,
+        "user_email": "minhal2@example.com",
+        "password": "$2b$12$wRgEfqOr8DkUOIYUSSWpzuAdtsaFe6o3B.4p4pwdTQt3u7Hi7pFhy"
+    },
+    {
+        "id": 7,
+        "user_email": "shameer@example.com",
+        "password": "$2b$12$9gQZ3usxS58MCOwGhB1lt.c8Dt4jW10rGglCq2XDgfCNG2o0xif.6"
+    },
+    {
+        "id": 1,
+        "user_email": "anasriaz0003@gmail.com",
+        "password": "$2b$12$.Em2x/.3T3r34gieeBPhf.WwjNZRFrkerU2rYb0s1pFKCDl1z8zPK"
+    }
+]
